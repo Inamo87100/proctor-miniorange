@@ -1,0 +1,523 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: exam-and-quiz-online-proctoring-with-lms-integration\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-03-09 06:33+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.3; wp-6.1.1\n"
+"X-Domain: exam-and-quiz-online-proctoring-with-lms-integration"
+
+#: admin/partials/mo-procto-settings.php:20
+msgid "ACCOUNT"
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:34
+msgid "Account"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:99
+#: admin/partials/mo-procto-settings.php:101
+msgid "Allow access"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:29
+msgid ""
+"Allow access - Enable will allow user to login current session and will "
+"remove all other sessions"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:116
+msgid "Browser Limitations"
+msgstr ""
+
+#: public/partials/mo-procto-start-exam.php:77
+msgid "Browser:"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:164
+msgid "By enabling this the test will be conducted in full screen mode."
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:34
+msgid ""
+"Camera and microphone Permission is required. Please reset the permissions "
+"and start again."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:117
+msgid "Candidate Monitoring"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:43
+msgid "Capture face is required."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:54
+#: admin/partials/mo-procto-specific-settings.php:158
+msgid "Complete Browser Lock"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:51
+msgid "Configure Settings"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:32
+msgid "Could not find camera device"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:125
+msgid "Delete video"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:100
+msgid "Deny access"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:95
+msgid "Detailed Report"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:102
+msgid "Disable access"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:30
+msgid ""
+"Disable access -Disable will not let user login until he logout from other "
+"devices."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:135
+msgid "Disable Inspect the browser"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:43
+msgid "Disable inspect the browser"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:147
+msgid "Disable mouse right button"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:44
+msgid "Disable mouse right click"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:153
+msgid "Disabling mouse right button will prevent opening context menu."
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:121
+msgid "Email"
+msgstr ""
+
+#: admin/partials/mo-procto-login.php:16
+msgid "Email :"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:40
+msgid "Email is not valid."
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:68
+msgid "Enable"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:189
+msgid "Enable Live Proctoring"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:26
+msgid ""
+"Enable Restrict Session Option - it restricts user to login in multiple "
+"Devices / Browsers"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:37
+msgid "Enable Restrict Tab Switch - it shows warning whenever user switch tab"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:126
+msgid "Enable Tab switch warnings"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:184
+msgid ""
+"Enable this feature to record video of candidate during test. you can watch "
+"it after the test is finished."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:195
+msgid "Enable this feature to view live video of candidate during test."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:178
+msgid "Enable Video recording"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:27
+msgid "Enter the maximum number of simultaneous sessions allowed for a user"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:38
+msgid ""
+"Enter the maximum number of tab switch - after this number the user will be "
+"logged out"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:83
+msgid "Enter the maximum simultaneous sessions allowed:"
+msgstr ""
+
+#: admin/partials/mo-procto-license.php:14
+msgid "Enter your license key to activate the plugin"
+msgstr ""
+
+#: admin/partials/mo-procto-license.php:13
+msgid "Enter your license key to activate the plugin:"
+msgstr ""
+
+#: admin/partials/mo-procto-login.php:21
+msgid "Enter your miniOrange password"
+msgstr ""
+
+#: admin/partials/mo-procto-support.php:33
+msgid "Enter your phone"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:50
+msgid "Exam Name"
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:30
+msgid "Exam Specific Settings"
+msgstr ""
+
+#. Name of the plugin
+msgid "exam-and-quiz-online-proctoring-with-lms-integration"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:46
+msgid "Finish Quiz"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:101
+msgid "Generate Detailed report :"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:22
+msgid "Go to Settings"
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:33
+msgid "Help"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:19
+msgid "How to use our Plugin ?"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://miniorange.com"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:44
+msgid "ID is required."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:52
+msgid "Inspect browser"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:39
+msgid "Kindly check your Mail server."
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:50
+msgid "Large"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:43
+msgid "LearnDash LMS"
+msgstr ""
+
+#: admin/partials/mo-procto-license.php:20
+msgid ""
+"License key you have entered here is associated with this site instance. In "
+"future, if you are re-installing the plugin or your site for any reason. You "
+"should deactivate and then delete the plugin from WordPress console and "
+"should not manually delete the plugin folder. So that you can resuse the "
+"same license key."
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:24
+#: admin/partials/mo-procto-settings.php:57
+msgid "Limit Simultaneous Session"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:56
+msgid "Live Proctoring"
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:32
+msgid "Live Streams"
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:30
+msgid "Live streams"
+msgstr ""
+
+#: admin/partials/mo-procto-license.php:21
+msgid ""
+"Making any kind of change to the plugin code will delete all your "
+"configuration and make the plugin unusable."
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:49
+msgid "Medium"
+msgstr ""
+
+#. Author of the plugin
+msgid "miniOrange"
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:21
+msgid "miniOrange Proctoring Solution"
+msgstr ""
+
+#: public/partials/mo-procto-start-exam.php:74
+msgid "miniOrange Secure Exam"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:53
+msgid "Mouse right button"
+msgstr ""
+
+#: admin/partials/mo-procto-support.php:28
+msgid ""
+"Need any help? We are available any time, Just send us a query so we can "
+"help you."
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:33
+#: admin/partials/mo-procto-live-streams.php:57
+msgid "Oops! Can't find candidates."
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:41
+msgid "Other Options"
+msgstr ""
+
+#: admin/partials/mo-procto-login.php:20
+msgid "Password :"
+msgstr ""
+
+#: admin/partials/mo-procto-license.php:16
+msgid "Please check this to confirm that you have read it:"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:41
+msgid "Please enter query"
+msgstr ""
+
+#: admin/partials/mo-procto-login.php:13
+msgid "Please login with your miniOrange Credentials"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:31
+msgid "Proctoring Settings"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:37
+msgid "Query Submitted Successfully."
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:31
+#: admin/partials/mo-procto-detail-report.php:93
+msgid "Reports"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:35
+msgid "Restrict Tab Switch"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:47
+#: admin/partials/mo-procto-specific-settings.php:204
+msgid "Save Changes"
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:44
+msgid "search.."
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:28
+msgid "Select Action - "
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:94
+msgid "Select All"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:49
+#: admin/partials/mo-procto-live-streams.php:35
+msgid "Select Exam"
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:33
+msgid "Select Exam to view live stream : "
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:84
+msgid "Select Exams for Settings :"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:105
+msgid "Select Quiz"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:96
+msgid "Select what will happen after session limit is reached :"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:40
+msgid "Select your Learning Management System :"
+msgstr ""
+
+#: admin/partials/mo-procto-help.php:23
+msgid "Select Your LMS - if you are using other LMS please let us know"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:89
+msgid "Selected Exams : "
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:36
+msgid "Sending...."
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:68
+msgid "Session Restriction"
+msgstr ""
+
+#: admin/partials/mo-procto-dashboard.php:29
+#: admin/partials/mo-procto-specific-settings.php:40
+msgid "Settings"
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:48
+msgid "Small"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:42
+msgid "Something went wrong."
+msgstr ""
+
+#: public/partials/mo-procto-start-exam.php:81
+msgid "Start exam"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:45
+msgid "Start Quiz"
+msgstr ""
+
+#: admin/partials/mo-procto-support.php:38
+msgid "Submit Query"
+msgstr ""
+
+#: admin/partials/mo-procto-support.php:27
+msgid "Support"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:48
+msgid "System check failed: Open your test in Chrome browser. "
+msgstr ""
+
+#: public/partials/mo-procto-start-exam.php:75
+msgid "System Requirements"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:47
+msgid "Tab switch restricted."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:51
+msgid "Tab switch warnings"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:122
+msgid "Tab Switches"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:38
+msgid "There is an error while sending your mail."
+msgstr ""
+
+#: admin/partials/mo-procto-license.php:21
+msgid "This is not a developer license."
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:141
+msgid "This will disable inspect the browser on quiz page."
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:77
+msgid "Toggle"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:120
+msgid "Username"
+msgstr ""
+
+#: admin/partials/mo-procto-detail-report.php:124
+msgid "Video"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:55
+msgid "Video recording"
+msgstr ""
+
+#: admin/partials/mo-procto-live-streams.php:47
+msgid "video size :"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:50
+msgid "View Settings"
+msgstr ""
+
+#: admin/partials/mo-procto-specific-settings.php:41
+msgid "View settings"
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:101
+msgid ""
+"will allow user to login but terminate all other active session when the "
+"limit reached."
+msgstr ""
+
+#: admin/partials/mo-procto-settings.php:102
+msgid "will not allow users to login when the limit is reached."
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"WP Proctoring tool can maintain academic integrity, prevent and deter "
+"cheating as well as help and support students to complete their virtual "
+"online examination successfully."
+msgstr ""
+
+#: admin/partials/mo-procto-support.php:35
+msgid "Write your query here"
+msgstr ""
+
+#: includes/class-proctoring-for-lms-constants.php:35
+msgid "Your browser doesn't support our plugin."
+msgstr ""
